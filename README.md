@@ -6,10 +6,10 @@
   </tr>
   <tr>
     <td>
-      <img src="./profile-summary-card-output/transparent/1-repos-per-language.svg" alt="Top Languages by Repo" />
+      <img src="./profile-summary-card-output/transparent/2-most-commit-language.svg" alt="Top Languages by Commit" />
     </td>
     <td>
-      <img src="./profile-summary-card-output/transparent/3-stats.svg" alt="Stats" />
+      <img src="./profile-summary-card-output/transparent/4-productive-time.svg" alt="Commits by Hour (UTC)" />
     </td>
   </tr>
 </table>
